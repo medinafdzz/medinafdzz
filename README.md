@@ -1,47 +1,63 @@
 # Alejandro Medina
 
-**Software Engineer — Safety-Critical Systems, AI Control & Verification**
+**Engineering reliable AI.**  
+AI verification · Mechanistic interpretability · AI safety & evaluation
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-medinafdzz.is--a.dev-111315?style=flat-square)](https://medinafdzz.is-a.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-medinafdzz-111315?style=flat-square)](https://www.linkedin.com/in/medinafdzz)
-[![Email](https://img.shields.io/badge/Email-amedinaf.it%40gmail.com-111315?style=flat-square)](mailto:amedinaf.it@gmail.com)
-[![Award](https://img.shields.io/badge/1st_Prize-C%C3%A1tedra_INDRA_UniOvi_(9.82%2F10)-b63723?style=flat-square)](https://www.funiovi.org/empresas/noticias/-/asset_publisher/wBPvnuGZI84p/content/catedra-ind-8)
+[![Portfolio](https://img.shields.io/badge/Portfolio-medinafdzz.is--a.dev-325EBA?style=flat-square)](https://medinafdzz.is-a.dev/)
+[![CV](https://img.shields.io/badge/CV-PDF-171A1D?style=flat-square)](https://medinafdzz.is-a.dev/CV.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-medinafdzz-171A1D?style=flat-square)](https://www.linkedin.com/in/medinafdzz)
+[![Email](https://img.shields.io/badge/Email-amedinaf.it%40gmail.com-171A1D?style=flat-square)](mailto:amedinaf.it@gmail.com)
 
----
-
-Software engineer building **safety-critical Air Traffic Management (ATM)** systems and **verifiable AI infrastructure**. Working in high-assurance aviation—where silent failures are unacceptable—shapes how I engineer with language models: **deterministic detection, hermetic sandboxing, and reproducible evaluation** instead of trusting unconstrained agents.
-
-Currently pursuing a **Master’s in Artificial Intelligence**, focusing on **AI Control**, **Automated Program Repair**, **Agentic Evaluations**, and **Mechanistic Interpretability**.
+I build tools for verifying, evaluating, and understanding AI systems. My work focuses on deterministic verification boundaries for coding agents and preregistered empirical methods for inspecting internal model representations beyond black-box behavior.
 
 ---
 
-## Featured Work
+## Selected recognition
 
-| Project | Focus | Highlights |
+- **First Prize, University of Oviedo** — *Cátedra INDRA Awards (2025–2026)* · Awarded to CodeGuardian (`9.82/10`, 1st among 22 B.Sc. and M.Sc. submissions) · [Official resolution](https://www.funiovi.org/empresas/noticias/-/asset_publisher/wBPvnuGZI84p/content/catedra-ind-8)
+- **Thesis Honors (10/10)** — B.Sc. in Computer Engineering, Escuela Politécnica de Ingeniería de Gijón, University of Oviedo
+- **M.Sc. in Artificial Intelligence** — *In progress (2026–2027)* · Focus on mechanistic interpretability, LLM safety evaluation, and AI control
+
+---
+
+## Selected engineering & research
+
+| Project | Status & Focus | Verified Evidence |
 | --- | --- | --- |
-| **[CodeGuardian](https://github.com/medinafdzz/CodeGuardian)** | AI Control · Sandboxed Verification | Local-first code review separating deterministic static analysis (**OpenGrep / SonarQube**), bounded LLM patch synthesis (**Ollama / OpenAI**, no write/exec), and credential-free offline **Docker** verification (`UID 10001`, `--read-only`, `--network none`). Verified **4,132 JUnit tests** on Apache Commons Compress 1.28.0 alongside recorded negative rejections. **1st Prize Cátedra INDRA (2025–2026, 9.82/10 across 22 BSc & MSc submissions).** |
-| **[Biprism](https://github.com/medinafdzz/Biprism)** | Mechanistic Interpretability · AI Safety | Research platform for inspecting LLM internals, detecting potential safety risks, and investigating model behavior through causal interventions. |
+| **[CodeGuardian](https://github.com/medinafdzz/CodeGuardian)** | Completed · Open source<br>Deterministic AI verification | Local-first code review separating offline static analysis (`OpenGrep` / `SonarQube`), bounded LLM patch synthesis (`Ollama` / opt-in `OpenAI`, no write or exec), and credential-free offline Docker testing (`UID 10001`, `--network none`, `--read-only`). Verified **4,132 JUnit tests** (`0` failures) on Apache Commons Compress 1.28.0 (`852d9c23`) while catching **3 of 4** compiling batch patches failing JUnit. |
+| **[Biprism](https://github.com/medinafdzz/Biprism)** | Active research · M.Sc. thesis<br>Mechanistic interpretability & AI safety | Completed three preregistered, commit-frozen H1 studies evaluating layer-17 internal readouts against output-side baselines: TruthfulQA (`+0.02899`), PopQA (`+0.02130`), and NQ-Open (`8,000` rows, `+0.03072`). Pooled Brier reduction **`+0.03043`** (95% CI `[0.02757, 0.03330]`, `I² = 0%`, blind judge audits `κ = 0.88 / 0.87`, all negative controls near zero; predictive, not causal). Exploratory Tier-2 causal pilot in progress. |
 
 ---
 
-## Engineering Focus & Tech Stack
+## Research & technical writing
 
-| Area | Technologies & Methods |
-| --- | --- |
-| **AI Safety, Evals & LLMs** | AI Control · Mechanistic Interpretability · Automated Red-Teaming · Agentic Evaluation Harnesses · Model Context Protocol (MCP) · PyTorch · Hugging Face Transformers · SFT / LoRA · Constrained Decoding · Ollama · MLflow |
-| **Sandboxing & Verification** | Docker (hardened non-root/offline workers) · Static Analysis & AST Introspection · OpenGrep · SonarQube · Mutation Testing (PiTest) · JaCoCo · GitHub Actions · Jenkins · Kubernetes |
-| **Systems & Languages** | Python · C++ · C · Java · SQL · Bash · Linux · Git |
-| **Data & Persistence** | PostgreSQL · MySQL · MariaDB |
-
----
-
-## Education & Recognition
-
-- **1st Prize — Cátedra INDRA Awards (2025–2026)** · University of Oviedo — Highest score (**9.82 / 10**) among 22 BSc & MSc submissions for *CodeGuardian* ([official resolution](https://www.funiovi.org/empresas/noticias/-/asset_publisher/wBPvnuGZI84p/content/catedra-ind-8))
-- **[M.S. in Artificial Intelligence](https://www.uax.com/titulaciones/master-inteligencia-artificial)** — Universidad Alfonso X el Sabio *(In progress)*
-- **[B.S. in Computer Engineering](https://epigijon.uniovi.es/infoacademica/grados/informatica/info)** — Escuela Politécnica de Ingeniería de Gijón, Universidad de Oviedo *(Thesis: CodeGuardian, Honors 10/10)*
-- **[Erasmus Exchange in Computer Science](https://corsi.unisa.it/informatica/en/home)** — Università degli Studi di Salerno, Italy
+| Date | Type | Document | Access |
+| --- | --- | --- | --- |
+| Nov 2026 | Technical report | **Beyond Compilation: Empirical Failure Modes of Bounded LLM Code Patches Under Fail-Closed Verification** | [PDF](https://medinafdzz.is-a.dev/papers/beyond-compilation-llm-verification.pdf) · [Web](https://medinafdzz.is-a.dev/papers/beyond-compilation-llm-verification.html) · [Evidence](https://github.com/medinafdzz/CodeGuardian/blob/main/examples/apache-commons-compress/README.md) |
+| Nov 2026 | Architecture report | **Local-First, Credential-Free Verification: Isolating Coding Agents via Two-Process Execution** | [PDF](https://medinafdzz.is-a.dev/papers/local-first-credential-free-verification.pdf) · [Web](https://medinafdzz.is-a.dev/papers/local-first-credential-free-verification.html) · [Docs](https://github.com/medinafdzz/CodeGuardian/blob/main/docs/developer-quickstart.md) |
+| 2026–2027 | Research report & protocol | **Biprism: Internal-State Predictive Gains Across Three Preregistered Studies and Causal Interpretability Protocol** | [PDF](https://medinafdzz.is-a.dev/papers/biprism-causal-interpretability-protocol.pdf) · [Web](https://medinafdzz.is-a.dev/papers/biprism-causal-interpretability-protocol.html) · [Validation](https://github.com/medinafdzz/Biprism/blob/main/docs/validation/h1-study3-nqopen-result.md) |
 
 ---
 
-*Always open to technical conversations around AI safety, evaluation harnesses, coding agents, and high-assurance systems.*
+## Technical skills
+
+Grouped by verified usage, separating production competencies from active research and planned learning.
+
+| Tier | Basis | Technologies & Methods |
+| --- | --- | --- |
+| **Core engineering** | Production ATM tooling & public repos | `Python` · `Java` · `C` · `C++` · `Bash` · `SQL` · `Linux` · `Git` · `Static analysis & AST` · `OpenGrep` · `SonarQube` · `Docker isolation` · `Maven` · `JUnit` · `pytest` · `JaCoCo` · `PiTest` · `Jenkins` · `GitHub Actions` |
+| **Applied AI & verification** | Implemented in CodeGuardian & web tooling | `Ollama` · `OpenAI API` · `Structured outputs` · `Bounded coding agents` · `Fail-closed CI gates` · `Model Context Protocol (MCP)` · `PostgreSQL / MySQL / MariaDB` · `React & Tailwind CSS` · `CSP & security headers` |
+| **Active research** | M.Sc. specialization & Biprism | `PyTorch` · `Hugging Face Transformers` · `NumPy / SciPy / scikit-learn` · `Residual stream analysis` · `Sparse autoencoders` · `Causal activation patching` · `LLM evaluation harnesses` · `AI control` · `uv & ruff` |
+| **Learning roadmap** | Next practical milestones *(not claimed as mastered)* | `TransformerLens` · `NNsight` · `SAELens & Gemma Scope` · `Inspect AI` · `vLLM` · `PEFT / LoRA / QLoRA` · `CUDA / Triton basics` · `Weights & Biases / MLflow` · `Kubernetes & Terraform` |
+
+---
+
+## Background
+
+- **Software Engineer** — *Indra Sistemas · Air Traffic Management (ATM)* (`Aug 2026 – Present`; Intern `Jan 2026 – Jul 2026`) — Internal engineering tools, backend components, static quality gates, and CI/CD workflows in safety-critical aviation systems (`Java`, `C`, `Python`, `Shell`, `Jenkins`, `SonarQube`).
+- **M.Sc. in Artificial Intelligence** — *Universidad Alfonso X el Sabio* (`2026 – 2027`, In progress).
+- **B.Sc. in Computer Engineering** — *University of Oviedo* (`2021 – 2026`, Thesis Honors `10/10`) · Erasmus Exchange at *Università degli Studi di Salerno* (`2024 – 2025`).
+
+---
+
+Open to AI research, safety, evaluation, and systems engineering roles across Europe or internationally — [medinafdzz.is-a.dev](https://medinafdzz.is-a.dev/) · [amedinaf.it@gmail.com](mailto:amedinaf.it@gmail.com)
