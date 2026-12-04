@@ -1,4 +1,4 @@
-# Alejandro Medina
+# Alejandro Medina Fernández
 
 **Engineering reliable AI.**  
 AI verification · Mechanistic interpretability · AI safety & evaluation
