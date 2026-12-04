@@ -3,10 +3,11 @@
 **Engineering reliable AI.**  
 AI verification · Mechanistic interpretability · AI safety & evaluation
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-medinafdzz.is--a.dev-325EBA?style=flat-square)](https://medinafdzz.is-a.dev/)
-[![CV](https://img.shields.io/badge/CV-PDF-171A1D?style=flat-square)](https://medinafdzz.is-a.dev/CV.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-medinafdzz-171A1D?style=flat-square)](https://www.linkedin.com/in/medinafdzz)
-[![Email](https://img.shields.io/badge/Email-amedinaf.it%40gmail.com-171A1D?style=flat-square)](mailto:amedinaf.it@gmail.com)
+[![Portfolio](https://img.shields.io/badge/%20-medinafdzz.is--a.dev-325EBA?style=flat-square&logo=googleearth&logoColor=white&labelColor=171A1D)](https://medinafdzz.is-a.dev/) &nbsp;
+[![CommitCoffee](https://img.shields.io/badge/%20-CommitCoffee-8B5A2B?style=flat-square&logo=buymeacoffee&logoColor=white&labelColor=171A1D)](https://commitcoffee.com/) &nbsp;
+[![CV](https://img.shields.io/badge/%20-CV%20PDF-DC2626?style=flat-square&logo=googledocs&logoColor=white&labelColor=171A1D)](https://medinafdzz.is-a.dev/CV.pdf) &nbsp;
+[![LinkedIn](https://img.shields.io/badge/in-medinafdzz-0A66C2?style=flat-square&labelColor=171A1D)](https://www.linkedin.com/in/medinafdzz) &nbsp;
+[![Email](https://img.shields.io/badge/%20-amedinaf.it%40gmail.com-059669?style=flat-square&logo=protonmail&logoColor=white&labelColor=171A1D)](mailto:amedinaf.it@gmail.com) &nbsp;
 
 I build tools for verifying, evaluating, and understanding AI systems. My work focuses on deterministic verification boundaries for coding agents and preregistered empirical methods for inspecting internal model representations beyond black-box behavior.
 
